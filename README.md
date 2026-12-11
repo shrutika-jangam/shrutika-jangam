@@ -25,3 +25,46 @@ I enjoy transforming engineering concepts into practical solutions through 3D CA
 - Composite Structural Analysis
 - Aerospace Design
 - Engineering Simulation & Optimization
+
+---
+
+## 02 / TECHNICAL SKILLS
+
+### Aerospace & Structural Engineering
+- Aircraft Structures
+- Structural Mechanics
+- Composite Materials
+- Structural Dynamics
+- Heat Transfer and Fluid Mechanics
+- Thermodynamics
+
+### CAD & Engineering Design
+- SolidWorks
+- 3D Part Modelling
+- Assembly Design
+- Engineering Drawing Interpretation
+- Dimensioning and Basic GD&T
+- Material Selection
+
+### Simulation & Analysis
+- ANSYS Mechanical
+- ANSYS ACP-Pre
+- Static Structural Analysis
+- Finite Element Analysis (FEA)
+- Modal Analysis
+- Composite Structural Analysis
+- Stress, Deformation and Failure Analysis
+
+### Programming & Computational Tools
+- Python
+- C
+- C++
+- MATLAB
+- MS Office
+
+### Aerospace Design & Applications
+- Aircraft Component Design
+- Aircraft Wing Structural Analysis
+- Composite T-Joint Modelling
+- UAV Conceptual Design
+- Engineering Simulation and Optimization
